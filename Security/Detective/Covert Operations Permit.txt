@@ -1,0 +1,24 @@
+[color=#cb0000]░░▄▀▀▄ [head=2]Detective[/head]
+░░█▄▄▀ [bold]Covert Operations Permit[/head]
+▄▀░░░░ [/color][color=#fafafa]Author: Gwistir[/color]
+──────────────────────────────────────────
+
+[bold]Permit Holder:[/bold] [signature]
+[bold]Reason for permit:[/bold] [form]
+[bold]Alternative ID Requested:[/bold] [check]
+[bold]Detailed plan of operation:[/bold] [form]
+
+[italic][color=#aaaaaa]If an Alternative ID has been requested, this ID may only be issued for the Service Department with the Head of Personnel's permission.[/color][/italic]
+
+Under the Standard Operating Procedure the Detective may go undercover, only with the Head of Security's permission. This permit must be kept by the Detective at all times, and be presented to the Captain, Head of Security, Head of Personnel, or Nanotrasen Representative if requested.
+
+[color=#8B0000][head=3]Acknowledgement of Receipt[/head]
+By stamping or signing below, you acknowledge receipt of this Covert Operations Permit and understand the risks involved.[/head][/color]
+
+Required:
+[bold]Detective:[/bold] [color=#002AAF][signature][/color]
+
+[bold]Head of Security:[/bold] [color=#002AAF][signature][/color]
+
+Optional (If Undercover ID requested):
+[bold]Head of Personnel:[/bold] [color=#002AAF][signature][/color]
