@@ -1,0 +1,15 @@
+[head=2]    ──═════  [color=#1b487e][/head]◥[head=2]North Pole[/head]◣[/color][head=2]  ═════──[/head]
+              [head=2] ────════  [color=#cb0000][/head][head=3]Santa[/head][/color][head=2]  ════────[/head]
+
+[form]
+
+══──══──══──══──══──══──══──══──══──══──══
+[color=Red]         ░░[color=Yellow]★[/color]░░░░░█▄░▄█ █▀▀ █▀█ █▀█ █░█ ░░[color=Yellow]★[/color]░░░░░░
+         ░░░░░[color=Yellow]★[/color]░░█░▀░█ █▀▀ ██▀ ██▀ ▀█▀ ░░░░░[color=Yellow]★[/color]░░░
+         ░░[color=Yellow]★[/color]░░░░░▀░░░▀ ▀▀▀ ▀░▀ ▀░▀ ░▀░ ░░[color=Yellow]★[/color]░░░░░░[/color]
+         [color=Lime] ░░█▀▀ █░█ █▀█ █ █▀▀ ▀█▀ █▄░▄█ █▀█ █▀▀░░░░
+          ░░█░░ █▀█ ██▀ █ ▀▀█ ░█░ █░▀░█ █▀█ ▀▀█░░░░
+          ░░▀▀▀ ▀░▀ ▀░▀ ▀ ▀▀▀ ░▀░ ▀░░░▀ ▀░▀ ▀▀▀░░░░[/color]
+
+[bolditalic]Santa Claus[/bolditalic]
+[color=#fafafa]Author: Gwistir[/color]
