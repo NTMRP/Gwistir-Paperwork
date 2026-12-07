@@ -1,0 +1,45 @@
+[head=2]    ──────═════  [color=#1b487e][/head]◥[head=2]N[/head]◣[/color][head=2]  ═════──────[/head]
+    [head=2] ────════  [color=#009100][/head][head=3]Station Report[/head][/color][head=2]  ════────[/head]
+Station ID: [form]
+Shift: [form]
+                              
+──────────────────────────────────────────
+• [color=#9fed58][bold]Service Department Report[/bold][/color]
+Head of Personnel: [form]
+Assistants: [form]
+Are Assistants being assigned work: [check]
+>[mono][form][/mono]
+──────────────────────────────────────────
+• [color=#ff5c5c][bold]Security Department Report[/bold][/color]
+Head of Security: [form]
+Security Cadets: [form]
+Are Security Cadet's being trained: [check]
+>[mono][form][/mono]
+──────────────────────────────────────────
+• [color=#c96dbf][bold]Research Department Report[/bold][/color]
+Research Director: [form]
+Research Assistants: [form]
+Are Research Assistants being trained: [check]
+>[mono][form][/mono]
+──────────────────────────────────────────
+• [color=#5b97bc][bold]Medical Department Report[/bold][/color]
+Chief Medical Officer: [form]
+Medical Interns: [form]
+Are Medical Interns being trained: [check]
+>[mono][form][/mono]
+──────────────────────────────────────────
+• [color=#FFA500][bold]Engineering Department Report[/bold][/color]
+Chief Engineer: [form]
+Technical Assistants: [form]
+Are Technical Assistant's being trained: [check]
+>[mono][form][/mono]
+──────────────────────────────────────────
+• [color=#d28150][bold]Logistics Department Report[/bold][/color]
+Quartermaster: [form]
+Cargo Technicians: [form]
+Are Cargo Technician's being trained: [check]
+>[mono][form][/mono]
+──────────────────────────────────────────
+
+
+Signed by: [color=Green][signature][/color]
