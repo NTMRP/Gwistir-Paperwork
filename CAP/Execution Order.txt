@@ -1,0 +1,13 @@
+[head=2]    ──────═════  [/head][color=DarkRed]◥[head=2]N[/head]◣[/color][head=2]  ═════──────[/head]
+   [head=2] ────════  [/head][head=3][bolditalic]Execution Order[/bolditalic][/head][head=2]  ════────[/head]
+[color=#fafafa]Author: Gwistir[/color]
+─────────────────────────────────────────
+
+Prisoner Name: [color=#1b67a5] [form][/color] 
+
+Prisoner Crime: [color=#1b67a5] [form][/color] 
+
+[/center]─────────────────────────────────────────
+I,[color=#1b67a5] [signature][/color], hereby authorize the execution of the above listed prisoner.
+─────────────────────────────────────────
+Signature of Head of Security or Captain: [color=#1b67a5] [signature][/color] 
