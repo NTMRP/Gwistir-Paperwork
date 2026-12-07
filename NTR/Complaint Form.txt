@@ -1,0 +1,42 @@
+# Formal Complaint Form
+[color=#1b67a5]█▄ █ ▀█▀    [head=3]Formal Complaint Form[/head]
+█ ▀█     █        [/color]
+──────────────────────────────────────────
+[head=2]Section A[/head]
+Your Name:   [color=#002AAF][form][/color]
+               ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+Your Role:   [color=#002AAF][form][/color]
+               ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+
+[head=2]Section B[/head]
+[bold]You are complaining about:[/bold]
+[check] A Person    [check] A Department    [check] Other
+[italic]If other, please skip to Section C[/italic]
+
+The person/department works in/is one of the following:
+[check] Sci     [check] Engi  [check] Service         [check] Cargo        [check] Grey
+[check] Med  [check] Sec   [check] Command   [check] CentCom  [check] Other
+
+[italic]If you are complaining about a person, please answer the following.[/italic]
+Name:    [color=#002AAF][form][/color]
+               ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+[italic]Please choose category(s) of misconduct the person or department has committed.[/italic]
+[check] Violation of Space Law      [check] Acting against NT interests
+[check] Destruction of Property   [check] Causing a disturbance
+[check] "Unspeakable Acts"          [check] Sabotage of equipment
+[check] Theft of Property               [check] Overly Bureaucratic
+[check] Overly Rude/Mean            [check] Not Bureaucratic Enough
+[check] Just really fucking annoying like my god man
+[check] Other:    [color=#002AAF][form][/color]
+               ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+[italic]How many people are affected by the misconduct?[/italic]
+[check] Just Me    [check] A few people    [check] A department worth
+[check] Multiple Departments worth    [check] Whole Station
+
+[head=2]Section C[/head]
+[bold]Please provide a detailed explanation of the missconduct below, providing all details relevant to the story.[/bold]
+
+[form]
+
+
+[bold]After you are done filling out this form, please either submit it to the Captain, the HoP, another relevant command head, or to CentCom via fax for review. Please refrain from involving multiple commanding officers unless it is absolutely nessecary.[/bold]

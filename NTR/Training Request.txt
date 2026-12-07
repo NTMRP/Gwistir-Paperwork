@@ -1,0 +1,23 @@
+# NTCTA-[form]
+[color=forestgreen]█▄ █ ▀█▀    [head=2]Career Training Assistance[/head]
+█ ▀█     █        [color=black][italic]NanoTrasen Representative[/italic][/color][/color]
+──────────────────────────────────────────
+[color=DimGray]Station ID:[/color] [form]
+[color=DimGray]Department:[/color] [form]
+[color=DimGray]Department Head:[/color] [form]
+[color=DimGray]Number of Trainees:[/color] [form]
+[color=DimGray]NCTR Requested:[/color] [check]
+──────────────────────────────────────────
+                                     [bold]Cause of Training Issue[/bold]
+Speciality Training Required: [check]
+Staff Shortages: [check]
+Department Overwhelmed: [check]
+Unwillingness of Coworkers: [check]
+No-Confidence in Department: [check]
+Incompetence in Command: [check]
+
+[form]
+──────────────────────────────────────────
+[signature]                                                                         
+                                                                                        [color=WhiteSmoke]Author: Gwistir[/color]
+[italic][color=DimGray]This document is for reporting issues with the training of new hires. If there is no reasonable excuse for the failure to train new hires, this must be included in this report.[/color][/italic]

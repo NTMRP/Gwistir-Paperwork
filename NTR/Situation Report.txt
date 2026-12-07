@@ -1,0 +1,15 @@
+# NTSR-2124-[form]
+[color=forestgreen]█▄ █ ▀█▀    [head=2]Situation Report[/head]
+█ ▀█     █        [color=black][italic]NanoTrasen Representative[/italic][/color][/color]
+──────────────────────────────────────────
+[color=DimGray]Station ID:[/color][form]
+[color=DimGray]Time of Report:[/color] [form]
+[color=DimGray]Severity:[/color] Low [check] Normal [check] High [check]
+──────────────────────────────────────────
+[form]
+
+──────────────────────────────────────────
+
+[signature]                                                                         
+                                                                                         [color=WhiteSmoke]Author: Gwistir[/color]
+[italic][color=Red]Notice[/color]: [color=DimGray]This document is only for notifying Central Command of an ongoing or resolved issue. A seperate Intervention Request form must be submitted.[/color][/italic].

@@ -1,0 +1,33 @@
+# NTIR-2124-[form]
+[color=forestgreen]█▄ █ ▀█▀    [head=2]Intervention Request[/head]
+█ ▀█     █        [color=black][italic]NanoTrasen Representative[/italic][/color][/color]
+──────────────────────────────────────────
+[color=DimGray]Station ID:[/color][form]
+[color=DimGray]Time of Request:[/color] [form]
+[color=DimGray]Severity:[/color] Low [check] Normal [check] High [check]
+[color=DimGray]Station Report:[/color] [check]
+[color=DimGray]Station Report ID:[/color] NTSR-2124-[form]
+──────────────────────────────────────────
+                        [bold][color=Gold]Low[/color] Severity Requested Intervention[/bold]
+                              Central Command Intern:  [check]
+                             Central Command Lawyer:  [check]
+                              Central Command Judge:   [check]
+                              Central Command Official: [check]
+
+[bold]                    [color=DarkOrange]Normal[/color] Severity Requested Intervention[/bold]
+                                          ERT Janitorial:   [ check]
+                                           ERT Medical:    [check]
+                                      ERT Engineering: [check]
+                                          ERT Security:     [check]
+                                                   CBURN:      [check]
+                                                    HECU:        [check]
+
+                     [bold][color=Crimson]High[/color] Severity Requested Intervention[/bold]
+                                                ERT Red: [check]
+──────────────────────────────────────────
+[form]
+
+──────────────────────────────────────────
+[signature]                                                                         
+                                                                                         [color=WhiteSmoke]Author: Gwistir[/color]
+[color=DarkGray][italic]Submission of an Intervention Request without a prior Station Report, is only permitted in extreme cases. Unreasonable failure to comply may result in penalization.[/italic][/color]
